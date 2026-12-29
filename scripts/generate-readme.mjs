@@ -70,7 +70,7 @@ function renderCardCell(item) {
     `      <br /><b>${item.title}</b>（<code>${item.width}×${item.height}</code> · ${item.sizeMB.toFixed(2)} MB）`,
     '      <br />',
     `      <a href="${item.rawUrl}">⬇️ 4K 原图直链</a> ·`,
-    `      <a href="${item.mirrorUrl}">🚀 国内加速直下</a>`,
+    `      <a href="${item.mirrorUrl}">🚀 国内加速原图</a>`,
     '    </td>',
   ].join('\n');
 }
@@ -119,7 +119,7 @@ function buildReadme(catalog) {
 [![Validate](https://github.com/mmmmiss/DeskSill-Wallpapers/actions/workflows/validate.yml/badge.svg)](https://github.com/mmmmiss/DeskSill-Wallpapers/actions/workflows/validate.yml)
 [![License](https://img.shields.io/badge/开源协议-MIT%20免费自取-6366f1?style=flat-square)](LICENSE)
 
-**[⬅️ 返回 DeskSill 主仓库](https://github.com/mmmmiss/DeskSill)** · **[🧩 官方插件库](https://github.com/mmmmiss/DeskSill-Plugins)** · **[📥 下载与导入教程](#-怎么保存与导入-desksill)** · **[🤝 投稿壁纸](CONTRIBUTING.md)**
+**[📦 一键打包下载全部 ${totalCount} 张 4K 原图（国内加速 ZIP）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)** · **[⬅️ 返回 DeskSill 主仓库](https://github.com/mmmmiss/DeskSill)** · **[🧩 官方插件库](https://github.com/mmmmiss/DeskSill-Plugins)** · **[📥 下载与导入教程](#-怎么保存与导入-desksill)** · **[🤝 投稿壁纸](CONTRIBUTING.md)**
 
 ${navLinks}
 
@@ -127,8 +127,10 @@ ${navLinks}
 
 ---
 
-> 💡 **快速预览提示**：画廊展示的是轻量缩略图以保证秒开，点击任意图片或下方的 **「⬇️ 4K 原图直链」/「🚀 国内加速直下」** 即可获取完整 \`3840×2160\` 无压缩原图（\`4:4:4\` 渐进式 JPEG）。  
-> 全部壁纸均经 **AI 原创生成 + Real-ESRGAN 4× GPU 超分 + Lanczos 精修**，零水印、零文字乱码，可直接设为 Windows / macOS 桌面壁纸，或一键导入 **[DeskSill 沉浸自习室](https://github.com/mmmmiss/DeskSill)** 使用。
+> 💡 **下载说明**：
+> - **整套一键下载（最省事）**：直接点击 **[📦 一键打包下载全部 ${totalCount} 张 4K 原图（国内加速 ZIP · 约 58 MB）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**（或 [GitHub 官方 ZIP](https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)），点击后浏览器会直接触发下载，解压后在 \`wallpapers/\` 目录里即可拿到全部 4K 原图。
+> - **单张自取**：画廊展示的是轻量缩略图以保证秒开，点击每张图下方的 **「🚀 国内加速原图」**（或 **「⬇️ 4K 原图直链」**）打开完整 \`3840×2160\` 原图后，**右键「图片另存为」**（或按 \`Ctrl+S\`）即可保存。
+> - 全部壁纸均经 **AI 原创生成 + Real-ESRGAN 4× GPU 超分 + Lanczos 精修**，零水印、零文字乱码，可直接设为 Windows / macOS 桌面壁纸，或一键导入 **[DeskSill 沉浸自习室](https://github.com/mmmmiss/DeskSill)** 使用。
 
 ---
 
@@ -139,8 +141,8 @@ ${sections.join('\n\n---\n\n')}
 ## 📥 怎么保存与导入 DeskSill？
 
 ### 1. 保存 4K 原图作为电脑桌面壁纸
-- **国内用户推荐**：直接点击壁纸下方的 **「🚀 国内加速直下」**，打开原图后右键 **「图片另存为」** 即可（如需一键打包下载整库，点击页面右上角绿色 **\`<> Code\` → \`Download ZIP\`**）。
-- **海外 / 代理用户**：点击图片本身或 **「⬇️ 4K 原图直链」** 即可获取原尺寸文件。
+- **一键打包全套（推荐）**：点击 **[📦 国内加速 ZIP 直下](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**，直接弹出浏览器下载框，一次性下载全部 ${totalCount} 张真 4K 原图。
+- **单张保存**：点击壁纸下方的 **「🚀 国内加速原图」**（基于 \`gh-proxy.org\` 节点）或 **「⬇️ 4K 原图直链」**，浏览器打开原图后 **右键「图片另存为」**（或 \`Ctrl+S\`）即可保存原尺寸文件。
 
 ### 2. 导入到 DeskSill 专注自习室
 1. 打开 **[DeskSill](https://github.com/mmmmiss/DeskSill/releases/latest)** → 进入 **番茄钟专注** → 点击 **切换专注场景**。

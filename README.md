@@ -9,7 +9,7 @@
 [![Validate](https://github.com/mmmmiss/DeskSill-Wallpapers/actions/workflows/validate.yml/badge.svg)](https://github.com/mmmmiss/DeskSill-Wallpapers/actions/workflows/validate.yml)
 [![License](https://img.shields.io/badge/开源协议-MIT%20免费自取-6366f1?style=flat-square)](LICENSE)
 
-**[⬅️ 返回 DeskSill 主仓库](https://github.com/mmmmiss/DeskSill)** · **[🧩 官方插件库](https://github.com/mmmmiss/DeskSill-Plugins)** · **[📥 下载与导入教程](#-怎么保存与导入-desksill)** · **[🤝 投稿壁纸](CONTRIBUTING.md)**
+**[📦 一键打包下载全部 30 张 4K 原图（国内加速 ZIP）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)** · **[⬅️ 返回 DeskSill 主仓库](https://github.com/mmmmiss/DeskSill)** · **[🧩 官方插件库](https://github.com/mmmmiss/DeskSill-Plugins)** · **[📥 下载与导入教程](#-怎么保存与导入-desksill)** · **[🤝 投稿壁纸](CONTRIBUTING.md)**
 
 **[🌸 治愈二次元](#cat-anime)** · **[🏔️ 绝美自然风景](#cat-nature)** · **[☕ 温馨室内](#cat-cozy)** · **[🌃 赛博](#cat-city)** · **[🎨 极简护眼](#cat-minimal)** · **[🪟 DeskSill 经典书房系列](#cat-classic-study)**
 
@@ -17,8 +17,10 @@
 
 ---
 
-> 💡 **快速预览提示**：画廊展示的是轻量缩略图以保证秒开，点击任意图片或下方的 **「⬇️ 4K 原图直链」/「🚀 国内加速直下」** 即可获取完整 `3840×2160` 无压缩原图（`4:4:4` 渐进式 JPEG）。  
-> 全部壁纸均经 **AI 原创生成 + Real-ESRGAN 4× GPU 超分 + Lanczos 精修**，零水印、零文字乱码，可直接设为 Windows / macOS 桌面壁纸，或一键导入 **[DeskSill 沉浸自习室](https://github.com/mmmmiss/DeskSill)** 使用。
+> 💡 **下载说明**：
+> - **整套一键下载（最省事）**：直接点击 **[📦 一键打包下载全部 30 张 4K 原图（国内加速 ZIP · 约 58 MB）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**（或 [GitHub 官方 ZIP](https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)），点击后浏览器会直接触发下载，解压后在 `wallpapers/` 目录里即可拿到全部 4K 原图。
+> - **单张自取**：画廊展示的是轻量缩略图以保证秒开，点击每张图下方的 **「🚀 国内加速原图」**（或 **「⬇️ 4K 原图直链」**）打开完整 `3840×2160` 原图后，**右键「图片另存为」**（或按 `Ctrl+S`）即可保存。
+> - 全部壁纸均经 **AI 原创生成 + Real-ESRGAN 4× GPU 超分 + Lanczos 精修**，零水印、零文字乱码，可直接设为 Windows / macOS 桌面壁纸，或一键导入 **[DeskSill 沉浸自习室](https://github.com/mmmmiss/DeskSill)** 使用。
 
 ---
 
@@ -34,14 +36,14 @@
       <br /><b>海边电车·盛夏微风</b>（<code>3840×2160</code> · 1.95 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-coastal-train.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-coastal-train.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-coastal-train.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sunset-rooftop.jpg"><img src="thumbs/anime/anime-sunset-rooftop.jpg" alt="黄昏天台·落日余晖 4K 原图" width="100%" /></a>
       <br /><b>黄昏天台·落日余晖</b>（<code>3840×2160</code> · 1.75 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sunset-rooftop.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sunset-rooftop.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sunset-rooftop.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -50,14 +52,14 @@
       <br /><b>星夜露台·仲夏银河</b>（<code>3840×2160</code> · 1.47 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-starry-balcony.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-starry-balcony.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-starry-balcony.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sakura-street.jpg"><img src="thumbs/anime/anime-sakura-street.jpg" alt="樱花坡道·春日晴空 4K 原图" width="100%" /></a>
       <br /><b>樱花坡道·春日晴空</b>（<code>3840×2160</code> · 2.66 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sakura-street.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sakura-street.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-sakura-street.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -66,7 +68,7 @@
       <br /><b>雨后神社·青苔石阶</b>（<code>3840×2160</code> · 2.45 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-rainy-shrine.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-rainy-shrine.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/anime/anime-rainy-shrine.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%"></td>
   </tr>
@@ -86,14 +88,14 @@
       <br /><b>冰岛极光·镜湖夜影</b>（<code>3840×2160</code> · 1.43 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-iceland-aurora.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-iceland-aurora.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-iceland-aurora.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-fuji-sunrise.jpg"><img src="thumbs/nature/nature-fuji-sunrise.jpg" alt="富士日出·云海朝霞 4K 原图" width="100%" /></a>
       <br /><b>富士日出·云海朝霞</b>（<code>3840×2160</code> · 1.29 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-fuji-sunrise.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-fuji-sunrise.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-fuji-sunrise.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -102,14 +104,14 @@
       <br /><b>海岸晚霞·橘子落日</b>（<code>3840×2160</code> · 1.53 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-ocean-twilight.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-ocean-twilight.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-ocean-twilight.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-alpine-lake.jpg"><img src="thumbs/nature/nature-alpine-lake.jpg" alt="阿尔卑斯·翡翠雪湖 4K 原图" width="100%" /></a>
       <br /><b>阿尔卑斯·翡翠雪湖</b>（<code>3840×2160</code> · 2.47 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-alpine-lake.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-alpine-lake.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-alpine-lake.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -118,14 +120,14 @@
       <br /><b>荒漠星河·大漠孤峰</b>（<code>3840×2160</code> · 1.59 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-milkyway-desert.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-milkyway-desert.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-milkyway-desert.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-misty-bamboo.jpg"><img src="thumbs/nature/nature-misty-bamboo.jpg" alt="翠竹幽径·晨雾山岚 4K 原图" width="100%" /></a>
       <br /><b>翠竹幽径·晨雾山岚</b>（<code>3840×2160</code> · 3.43 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-misty-bamboo.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-misty-bamboo.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/nature/nature-misty-bamboo.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
 </table>
@@ -144,14 +146,14 @@
       <br /><b>雨夜咖啡馆·暖灯窗畔</b>（<code>3840×2160</code> · 1.40 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-cafe.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-cafe.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-cafe.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-fireplace-cabin.jpg"><img src="thumbs/cozy/cozy-fireplace-cabin.jpg" alt="壁炉木屋·雪夜书架 4K 原图" width="100%" /></a>
       <br /><b>壁炉木屋·雪夜书架</b>（<code>3840×2160</code> · 2.47 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-fireplace-cabin.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-fireplace-cabin.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-fireplace-cabin.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -160,14 +162,14 @@
       <br /><b>复古书阁·午后暖阳</b>（<code>3840×2160</code> · 2.39 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-vintage-library.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-vintage-library.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-vintage-library.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-train.jpg"><img src="thumbs/cozy/cozy-rainy-train.jpg" alt="雨夜列车·窗外流光 4K 原图" width="100%" /></a>
       <br /><b>雨夜列车·窗外流光</b>（<code>3840×2160</code> · 1.74 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-train.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-train.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-rainy-train.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -176,7 +178,7 @@
       <br /><b>海景露台·薄荷微风</b>（<code>3840×2160</code> · 0.99 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-seaside-balcony.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-seaside-balcony.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/cozy/cozy-seaside-balcony.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%"></td>
   </tr>
@@ -196,14 +198,14 @@
       <br /><b>雨夜霓虹·赛博小巷</b>（<code>3840×2160</code> · 2.33 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-rain-neon.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-rain-neon.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-rain-neon.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-skyline-night.jpg"><img src="thumbs/city/city-skyline-night.jpg" alt="高空夜景·流光立交 4K 原图" width="100%" /></a>
       <br /><b>高空夜景·流光立交</b>（<code>3840×2160</code> · 2.39 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-skyline-night.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-skyline-night.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-skyline-night.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -212,14 +214,14 @@
       <br /><b>暮色都市·粉紫天际</b>（<code>3840×2160</code> · 2.22 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-tokyo-dusk.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-tokyo-dusk.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-tokyo-dusk.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-wet-bridge.jpg"><img src="thumbs/city/city-wet-bridge.jpg" alt="雾雨跨海·蓝调灯塔 4K 原图" width="100%" /></a>
       <br /><b>雾雨跨海·蓝调灯塔</b>（<code>3840×2160</code> · 1.08 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-wet-bridge.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-wet-bridge.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/city/city-wet-bridge.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
 </table>
@@ -238,14 +240,14 @@
       <br /><b>暗夜流光·深空丝绸</b>（<code>3840×2160</code> · 0.38 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-dark-silk.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-dark-silk.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-dark-silk.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-wabisabi-light.jpg"><img src="thumbs/minimal/minimal-wabisabi-light.jpg" alt="侘寂光影·极简建筑 4K 原图" width="100%" /></a>
       <br /><b>侘寂光影·极简建筑</b>（<code>3840×2160</code> · 0.90 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-wabisabi-light.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-wabisabi-light.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-wabisabi-light.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -254,14 +256,14 @@
       <br /><b>森语玻璃·磨砂光晕</b>（<code>3840×2160</code> · 1.14 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-emerald-glass.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-emerald-glass.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-emerald-glass.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-warm-dune.jpg"><img src="thumbs/minimal/minimal-warm-dune.jpg" alt="暖沙曲影·低饱和留白 4K 原图" width="100%" /></a>
       <br /><b>暖沙曲影·低饱和留白</b>（<code>3840×2160</code> · 1.13 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-warm-dune.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-warm-dune.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/minimal/minimal-warm-dune.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
 </table>
@@ -280,14 +282,14 @@ DeskSill 内置 6 款第一人称全景书桌窗景原图，同源 MIT 开源免
       <br /><b>雪山书房</b>（<code>3840×2160</code> · 2.18 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-snow.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-snow.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-snow.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-sakura.jpg"><img src="thumbs/classic-study/study-sakura.jpg" alt="京都樱庭 4K 原图" width="100%" /></a>
       <br /><b>京都樱庭</b>（<code>3840×2160</code> · 3.07 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-sakura.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-sakura.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-sakura.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -296,14 +298,14 @@ DeskSill 内置 6 款第一人称全景书桌窗景原图，同源 MIT 开源免
       <br /><b>雨山暖灯</b>（<code>3840×2160</code> · 1.55 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-rain.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-rain.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-rain.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-forest.jpg"><img src="thumbs/classic-study/study-forest.jpg" alt="晨雾林屋 4K 原图" width="100%" /></a>
       <br /><b>晨雾林屋</b>（<code>3840×2160</code> · 2.93 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-forest.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-forest.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-forest.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
   <tr>
@@ -312,14 +314,14 @@ DeskSill 内置 6 款第一人称全景书桌窗景原图，同源 MIT 开源免
       <br /><b>晴夏海窗</b>（<code>3840×2160</code> · 1.88 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-summer.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-summer.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-summer.jpg">🚀 国内加速原图</a>
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-night.jpg"><img src="thumbs/classic-study/study-anime-night.jpg" alt="星夜阁楼 4K 原图" width="100%" /></a>
       <br /><b>星夜阁楼</b>（<code>3840×2160</code> · 1.49 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-night.jpg">⬇️ 4K 原图直链</a> ·
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-night.jpg">🚀 国内加速直下</a>
+      <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-anime-night.jpg">🚀 国内加速原图</a>
     </td>
   </tr>
 </table>
@@ -329,8 +331,8 @@ DeskSill 内置 6 款第一人称全景书桌窗景原图，同源 MIT 开源免
 ## 📥 怎么保存与导入 DeskSill？
 
 ### 1. 保存 4K 原图作为电脑桌面壁纸
-- **国内用户推荐**：直接点击壁纸下方的 **「🚀 国内加速直下」**，打开原图后右键 **「图片另存为」** 即可（如需一键打包下载整库，点击页面右上角绿色 **`<> Code` → `Download ZIP`**）。
-- **海外 / 代理用户**：点击图片本身或 **「⬇️ 4K 原图直链」** 即可获取原尺寸文件。
+- **一键打包全套（推荐）**：点击 **[📦 国内加速 ZIP 直下](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**，直接弹出浏览器下载框，一次性下载全部 30 张真 4K 原图。
+- **单张保存**：点击壁纸下方的 **「🚀 国内加速原图」**（基于 `gh-proxy.org` 节点）或 **「⬇️ 4K 原图直链」**，浏览器打开原图后 **右键「图片另存为」**（或 `Ctrl+S`）即可保存原尺寸文件。
 
 ### 2. 导入到 DeskSill 专注自习室
 1. 打开 **[DeskSill](https://github.com/mmmmiss/DeskSill/releases/latest)** → 进入 **番茄钟专注** → 点击 **切换专注场景**。
