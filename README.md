@@ -286,7 +286,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-autumn-cloud.jpg"><img src="thumbs/classic-study/study-autumn-cloud.jpg" alt="秋山云海书房 4K 原图" width="100%" /></a>
-      <br /><b>秋山云海书房</b>（<code>3840×2160</code> · 1.51 MB）
+      <br /><b>秋山云海书房</b>（<code>3840×2160</code> · 1.81 MB）
       <br />
       <a href="https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-autumn-cloud.jpg">⬇️ 4K 原图直链</a> ·
       <a href="https://gh-proxy.org/https://raw.githubusercontent.com/mmmmiss/DeskSill-Wallpapers/main/wallpapers/classic-study/study-autumn-cloud.jpg">🚀 国内加速原图</a>
