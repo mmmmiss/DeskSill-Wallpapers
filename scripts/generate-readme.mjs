@@ -99,6 +99,7 @@ function renderCategorySection(cat, items) {
 
 function buildReadme(catalog) {
   const totalCount = catalog.wallpapers.length;
+  const approxZipMB = Math.round(catalog.wallpapers.reduce((s, w) => s + w.sizeBytes, 0) / (1024 * 1024));
   const navLinks = catalog.categories
     .map((c) => `**[${CATEGORY_EMOJI[c.id] || '🖼️'} ${c.name.split(' · ')[0]}](#cat-${c.id})**`)
     .join(' · ');
@@ -128,7 +129,7 @@ ${navLinks}
 ---
 
 > 💡 **下载说明**：
-> - **整套一键下载（最省事）**：直接点击 **[📦 一键打包下载全部 ${totalCount} 张 4K 原图（国内加速 ZIP · 约 58 MB）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**（或 [GitHub 官方 ZIP](https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)），点击后浏览器会直接触发下载，解压后在 \`wallpapers/\` 目录里即可拿到全部 4K 原图。
+> - **整套一键下载（最省事）**：直接点击 **[📦 一键打包下载全部 ${totalCount} 张 4K 原图（国内加速 ZIP · 约 ${approxZipMB} MB）](https://gh-proxy.org/https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)**（或 [GitHub 官方 ZIP](https://github.com/mmmmiss/DeskSill-Wallpapers/archive/refs/heads/main.zip)），点击后浏览器会直接触发下载，解压后在 \`wallpapers/\` 目录里即可拿到全部 4K 原图。
 > - **单张自取**：画廊展示的是轻量缩略图以保证秒开，点击每张图下方的 **「🚀 国内加速原图」**（或 **「⬇️ 4K 原图直链」**）打开完整 \`3840×2160\` 原图后，**右键「图片另存为」**（或按 \`Ctrl+S\`）即可保存。
 > - 全部壁纸均经 **AI 原创生成 + Real-ESRGAN 4× GPU 超分 + Lanczos 精修**，零水印、零文字乱码，可直接设为 Windows / macOS 桌面壁纸，或一键导入 **[DeskSill 沉浸自习室](https://github.com/mmmmiss/DeskSill)** 使用。
 
