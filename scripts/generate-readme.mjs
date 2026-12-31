@@ -14,6 +14,12 @@ const CATEGORY_EMOJI = {
   city: '🌃',
   minimal: '🎨',
   'classic-study': '🪟',
+  scifi: '🌌',
+  guofeng: '🖌️',
+  fantasy: '🔮',
+  architecture: '🏛️',
+  retro: '🎞️',
+  macro: '🪼',
 };
 
 function sha256File(filePath) {
@@ -163,7 +169,13 @@ DeskSill-Wallpapers/
 │   ├── cozy/            # 温馨室内 · 沉浸空间
 │   ├── city/            # 赛博 · 都市夜景
 │   ├── minimal/         # 极简护眼 · 高级质感
-│   └── classic-study/   # DeskSill 经典书房系列
+│   ├── classic-study/   # DeskSill 经典书房系列
+│   ├── scifi/           # 宇宙科幻 · 星际深空
+│   ├── guofeng/         # 国风美学 · 新中式
+│   ├── fantasy/         # 奇幻秘境 · 史诗幻想
+│   ├── architecture/    # 建筑光影 · 空间几何
+│   ├── retro/           # 复古胶片 · 落日黄昏
+│   └── macro/           # 深海微距 · 治愈自然
 ├── thumbs/              # 640×360 画廊轻量预览缩略图
 ├── catalog.json         # 机器可读索引（含分辨率、体积、SHA256 与加速直链）
 └── scripts/
